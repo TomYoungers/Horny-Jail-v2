@@ -2938,6 +2938,7 @@
 	dir = 8
 	},
 /obj/structure/cable,
+/obj/machinery/camera/directional/north,
 /turf/open/floor/carpet/neon/simple/purple,
 /area/station/common/night_club/changing_room{
 	name = "Night Club Sec"
@@ -4014,14 +4015,7 @@
 /turf/open/floor/iron,
 /area/station/service/hydroponics)
 "awF" = (
-/obj/effect/mapping_helpers/airlock/access/all/entertainment/general,
-/obj/machinery/door/airlock{
-	icon = 'modular_skyrat/modules/aesthetics/airlock/icons/airlocks/station/plasma.dmi';
-	id_tag = "SecClubPost1";
-	name = "Inferno Night Club";
-	glass = 1;
-	opacity = 0
-	},
+/obj/effect/spawner/structure/window/reinforced/plasma,
 /turf/open/floor/carpet/neon/simple/purple,
 /area/station/common/night_club)
 "awG" = (
@@ -4301,6 +4295,7 @@
 	normaldoorcontrol = 1;
 	pixel_y = -2
 	},
+/obj/machinery/camera/directional/east,
 /turf/open/floor/iron/dark/diagonal,
 /area/station/commons/dorms)
 "axw" = (
@@ -6494,11 +6489,13 @@
 /turf/open/floor/wood/tile,
 /area/station/commons/dorms)
 "aGh" = (
-/obj/structure/safe,
 /obj/effect/spawner/random/entertainment/money_medium,
 /obj/effect/spawner/random/entertainment/drugs,
 /obj/effect/spawner/random/entertainment/drugs,
 /obj/effect/spawner/random/entertainment/drugs,
+/obj/effect/spawner/random/entertainment/money_medium,
+/obj/structure/table/wood,
+/obj/effect/spawner/random/entertainment/money_medium,
 /obj/effect/spawner/random/entertainment/money_medium,
 /turf/open/floor/wood,
 /area/station/common/night_club/changing_room{
@@ -40227,6 +40224,7 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 8
 	},
+/obj/machinery/camera/directional/north,
 /turf/open/floor/carpet/neon/simple/purple,
 /area/station/common/night_club)
 "hhR" = (
@@ -40420,7 +40418,7 @@
 /turf/open/floor/iron/dark,
 /area/station/ai_monitored/turret_protected/aisat_interior)
 "hns" = (
-/obj/machinery/camera/directional/east,
+/obj/machinery/camera/directional/north,
 /turf/open/floor/glass/reinforced,
 /area/station/commons/dorms)
 "hnt" = (
@@ -43388,14 +43386,7 @@
 /area/station/science/ordnance)
 "jaC" = (
 /obj/structure/sign/poster/contraband/double_rainbow/directional/south,
-/obj/effect/mapping_helpers/airlock/access/all/entertainment/general,
-/obj/machinery/door/airlock{
-	icon = 'modular_skyrat/modules/aesthetics/airlock/icons/airlocks/station/plasma.dmi';
-	id_tag = "SecClubPost1";
-	name = "Inferno Night Club";
-	glass = 1;
-	opacity = 0
-	},
+/obj/effect/spawner/structure/window/reinforced/plasma,
 /turf/open/floor/carpet/neon/simple/purple,
 /area/station/common/night_club)
 "jaH" = (
@@ -44474,6 +44465,7 @@
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 4
 	},
+/obj/machinery/camera/directional/west,
 /turf/open/floor/carpet/neon/simple/purple,
 /area/station/common/night_club)
 "jEc" = (
@@ -45812,6 +45804,7 @@
 	pixel_y = 14
 	},
 /obj/effect/spawner/random/food_or_drink/cups,
+/obj/machinery/camera/directional/west,
 /turf/open/floor/carpet/neon/simple/red,
 /area/station/common/night_club)
 "kpe" = (
@@ -57074,6 +57067,10 @@
 /obj/effect/turf_decal/vg_decals/department/bar,
 /turf/open/floor/iron,
 /area/station/hallway/primary/starboard)
+"ryx" = (
+/obj/machinery/camera/directional/south,
+/turf/open/floor/iron/dark/side,
+/area/station/commons/dorms)
 "ryC" = (
 /obj/machinery/atmospherics/pipe/layer_manifold/scrubbers/hidden{
 	dir = 4
@@ -57821,7 +57818,7 @@
 /turf/open/floor/mineral/titanium/blue,
 /area/station/commons/toilet)
 "rVm" = (
-/obj/effect/landmark/start/security_officer,
+/obj/effect/landmark/start/club_security,
 /turf/open/floor/iron/dark/diagonal,
 /area/station/commons/dorms)
 "rVn" = (
@@ -107385,7 +107382,7 @@ dSy
 aCf
 bte
 rDL
-avp
+ryx
 arf
 aGe
 dBS
@@ -108668,7 +108665,7 @@ axx
 oQN
 aEN
 arf
-aMq
+hns
 nYk
 jzt
 hgK
@@ -108927,7 +108924,7 @@ arf
 arf
 aMq
 cpW
-hns
+aMq
 gyl
 axt
 rVm
